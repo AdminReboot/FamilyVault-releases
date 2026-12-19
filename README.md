@@ -14,8 +14,19 @@
 ## Cài đặt
 
 1. Vào mục **Releases**, tải `FamilyVault.exe`.
-2. Bấm đúp để chạy, trình duyệt sẽ tự mở `http://127.0.0.1:8787`. Không cần cài Python.
-3. Giữ cửa sổ đen mở khi đang dùng; đóng cửa sổ là tắt app.
+2. Bấm đúp để mở cửa sổ ứng dụng. Không cần cài Python. Lần mở đầu có thể lâu hơn do phần mềm
+   diệt virus quét file.
+3. Dùng nút **Khóa / Mở khóa** và nút nguồn ở góc phải để khóa vault hoặc tắt app.
+
+Cần Windows 10/11 có WebView2 (thường có sẵn). Thiếu WebView2 thì app mở trong trình duyệt.
+
+## Cập nhật
+
+Từ bản 0.2.0, app tự kiểm tra bản mới khi mở và sau mỗi 6 giờ. Khi có, nút phiên bản ở góc phải sẽ
+sáng lên; bấm **Cập nhật và mở lại** để tải, đối chiếu SHA-256 và cài. Việc kiểm tra chỉ hỏi GitHub số
+phiên bản, không gửi dữ liệu của bạn, và tắt được trong cùng hộp thoại.
+
+Đang dùng 0.1.0 thì cần tải bản mới thủ công một lần.
 
 File chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo. Đối chiếu mã SHA-256 với
 `SHA256SUMS.txt` trong cùng bản phát hành trước khi chạy.
